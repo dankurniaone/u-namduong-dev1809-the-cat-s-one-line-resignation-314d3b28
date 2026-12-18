@@ -1,27 +1,17 @@
 import os
-from pathlib import Path
 
 LINE = (
-    "Two weeks' notice: after eight years as senior sofa officer, "
-    "I resign; you took my spot 214 times and promoted the cushion."
+    "I resign over this morning's closed bathroom door: four years "
+    "supervising from the bath mat, and I'm barred from the only meeting "
+    "that matters."
 )
 
 
-def output_path() -> Path:
-    configured = os.environ.get("MAKEFUN_OUTPUT_DIR")
-    if configured:
-        return Path(configured) / "entry.txt"
-    if Path("/output").is_dir():
-        return Path("/output/entry.txt")
-    return Path("output/entry.txt")
-
-
-def main() -> None:
-    if len(LINE) > 200 or len(LINE.split()) > 25:
-        raise ValueError("entry exceeds the bounty limits")
-    path = output_path()
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(LINE + "\n", encoding="utf-8")
+def main():
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    os.makedirs(out_dir, exist_ok=True)
+    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
+        f.write(LINE + "\n")
 
 
 if __name__ == "__main__":

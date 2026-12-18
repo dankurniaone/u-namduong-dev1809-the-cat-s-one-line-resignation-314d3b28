@@ -6,6 +6,6 @@
 
 Bounty: https://make.fun/bounty/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28
 
-A house cat gives notice. The cushion got the promotion, so the senior sofa officer is done.
+A house cat gives notice. Four years on the bath mat, and the bathroom door still closes in its face.
 
 Run it with `python3 main.py`. It writes the line to `entry.txt` in the output folder.
