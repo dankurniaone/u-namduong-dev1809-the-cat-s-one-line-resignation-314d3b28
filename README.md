@@ -6,6 +6,6 @@
 
 Bounty: https://make.fun/bounty/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28
 
-A house cat gives notice. Four years on the bath mat, and the bathroom door still closes in its face.
+A house cat gives notice. It filed 214 written complaints in the litter box, and every one got scooped out unread.
 
 Run it with `python3 main.py`. It writes the line to `entry.txt` in the output folder.
